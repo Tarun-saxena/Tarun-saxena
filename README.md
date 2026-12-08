@@ -1,25 +1,8 @@
-<h1 align="center">Tarun Saxena</h1>
-<p align="center">
-Full Stack Developer focused on building scalable, production-ready backend systems with TypeScript.
-</p>
+#### Sup! I'm Tarun
+*I build backends that don't panic when traffic does.*
 
-## About
-I'm a backend-focused full stack developer working with modern web and infrastructure technologies. Currently building **Argus**, an AI-powered GitHub issue matching platform, and sharpening my skills in:
-- Distributed systems & queue-based architectures
-- AI-powered backend features (embeddings, LLM integrations)
-- Cloud deployment & DevOps workflows
+Backend-focused full-stack engineer working with TypeScript, Node.js, queues, and cloud infra.
 
----
-
-## Tech Stack
-<p align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,postgres,mongodb,prisma,redis,docker,aws,git,github,vscode,postman" />
-</p>
-
----
-
-## Current Focus
-- Building and deploying **Argus** — a Turborepo monorepo (Next.js, Express, BullMQ, Prisma/Neon, Redis) with AI-driven issue scoring
-- Deploying backend infra with AWS EC2, nginx, and PM2
-- Implementing semantic search with pgvector
-- Deepening knowledge of system design and distributed systems
+- Shipping **[Argus](https://github.com/Tarun-saxena/Argus)** — AI-powered GitHub issue matching
+- Exploring **BullMQ retry storms**, **Kubernetes**, and **Prometheus/Grafana**
+- Find me on [X](https://x.com/Tarun__Saxena)
